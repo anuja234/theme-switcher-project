@@ -1,0 +1,96 @@
+/* Reset default spacing */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+    /* Center everything */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    transition: 0.5s;
+}
+
+/* Main container */
+.main-box {
+    text-align: center;
+    padding: 30px;
+    border-radius: 10px;
+    width: 350px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* Inputs styling */
+input, textarea, select, button {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+}
+
+/* Buttons group */
+.buttons button {
+    width: auto;
+    margin: 5px;
+}
+
+/* ---------------- THEMES ---------------- */
+
+/* -------- STYLE 1 (Sky Blue + White Text) -------- */
+.style1 {
+    background-color: skyblue;
+    color: white;
+}
+
+.style1 .main-box {
+    background: #0288d1;
+}
+
+.style1 input, 
+.style1 textarea, 
+.style1 select, 
+.style1 button {
+    background-color: white;
+    color: black;
+    border: none;
+}
+
+/* -------- STYLE 2 (Dark + Red Text) -------- */
+.style2 {
+    background-color: #222;
+    color: red;
+}
+
+.style2 .main-box {
+    background: #333;
+}
+
+.style2 input, 
+.style2 textarea, 
+.style2 select, 
+.style2 button {
+    background-color: #444;
+    color: red;
+    border: 1px solid red;
+}
+
+/* -------- STYLE 3 (Light + Black Text) -------- */
+.style3 {
+    background-color: #6cf160;
+    color: black;
+}
+
+.style3 .main-box {
+    background: #09dc41;
+}
+
+.style3 input, 
+.style3 textarea, 
+.style3 select, 
+.style3 button {
+    background-color: #e0e0e0;
+    color: black;
+    border: 1px solid black;
+}
